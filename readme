@@ -1,0 +1,7 @@
+trebuie sa va creati un fisier .env la voi pe local
+
+sa aiba formatul asta (cheile sunt pe whatsapp)
+
+RPC_URL=test
+PRIVATE_KEY=test
+CONTRACT_ADDRESS=testare
